@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.npm-cache/
+.gitpush/
+
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+next-dev*.log
+NOTATKA_DO_PREZENTACJI.txt
